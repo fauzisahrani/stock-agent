@@ -1,6 +1,2 @@
-node_modules/
-.next/
-dist/
-.env
-.turbo/
-credentials.json
+# Exceeds GitHub's 100MB per-file hard limit
+**/next-swc.*.node
