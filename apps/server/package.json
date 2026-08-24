@@ -1,0 +1,25 @@
+{
+  "name": "@pojie/server",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@pojie/shared": "workspace:*",
+    "hono": "^4",
+    "@hono/node-server": "^1",
+    "playwright": "^1",
+    "yahoo-finance2": "^2",
+    "@anthropic-ai/vertex-sdk": "^0.14",
+    "@google-cloud/vertexai": "^1",
+    "dotenv": "^16"
+  },
+  "devDependencies": {
+    "tsx": "^4",
+    "vitest": "^3",
+    "@types/node": "^22"
+  }
+}

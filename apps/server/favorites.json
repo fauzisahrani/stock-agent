@@ -1,0 +1,58 @@
+[
+  {
+    "ticker": "SUNWAY",
+    "name": "Sunway Berhad",
+    "code": "5211",
+    "sector": "Diversified Industrials Industrial Products & Services, Main Market",
+    "market": "bursa"
+  },
+  {
+    "ticker": "MSFT",
+    "name": "Microsoft Corp",
+    "code": "MSFT",
+    "sector": "Technology",
+    "market": "us"
+  },
+  {
+    "ticker": "TM",
+    "name": "Telekom Malaysia Berhad",
+    "code": "4863",
+    "sector": "Telecommunications Service Providers Telecommunications & Media, Main Market",
+    "market": "bursa"
+  },
+  {
+    "ticker": "TENAGA",
+    "name": "Tenaga Nasional Bhd",
+    "code": "5347",
+    "sector": "Electricity Utilities, Main Market",
+    "market": "bursa"
+  },
+  {
+    "ticker": "GDGROUP",
+    "name": "Golden Destinations Group Berhad",
+    "code": "0398",
+    "sector": "Travel, Leisure & Hospitality Consumer Products & Services, Ace Market",
+    "market": "bursa"
+  },
+  {
+    "ticker": "META",
+    "name": "Meta Platforms, Inc.",
+    "code": "META",
+    "sector": "Technology",
+    "market": "us"
+  },
+  {
+    "ticker": "AAPL",
+    "name": "Apple Inc.",
+    "code": "AAPL",
+    "sector": "Technology",
+    "market": "us"
+  },
+  {
+    "ticker": "GOOGL",
+    "name": "Alphabet Inc.",
+    "code": "GOOGL",
+    "sector": "Technology",
+    "market": "us"
+  }
+]

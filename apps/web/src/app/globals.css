@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --color-slate-950: #020617;
+  --color-slate-900: #0f172a;
+}
